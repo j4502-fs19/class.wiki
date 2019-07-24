@@ -147,6 +147,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Why do pull quotes exist on the web?](https://adactio.com/journal/11102)
 - [Web Safe Fonts from W3](https://www.w3schools.com/cssref/css_websafe_fonts.asp)
 - [Turning Type Sideways](https://www.typography.com/blog/turning-type-sideways)
+- [Recognizing Font Styles](https://betterwebtype.com/articles/2019/07/14/recognising-font-styles/)
 
 ## Browser Testing 
 - [Can I Use _____?](https://caniuse.com/#)
