@@ -38,6 +38,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Accessibility is Not Enough](https://www.nngroup.com/articles/accessibility-is-not-enough/)
 - [Building Accessible Websites and Apps is a Moral Obligation](https://gomakethings.com/building-accessible-websites-and-apps-is-a-moral-obligation/)
 - [All technology is assistive](https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.s5y72qvbg)
+- [Five keys to accessible web typography](https://betterwebtype.com/articles/2019/06/16/5-keys-to-accessible-web-typography/)
 
 ## Design Philosophy
 
