@@ -195,7 +195,7 @@ Maps:
 - [US Land Use](https://www.bloomberg.com/graphics/2018-us-land-use/) 
 
 Other: 
-
+- [The Atlas of Moons](https://www.nationalgeographic.com/science/2019/07/the-atlas-of-moons/)
 - [Notre Dame fire](https://www.nytimes.com/interactive/2019/07/16/world/europe/notre-dame.html)
 - [WaPo on solar eclipses](https://www.washingtonpost.com/graphics/national/eclipse/?tid=sm_tw&utm_term=.67e36f665299)
 - [Summers Are Getting Hotter](https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html)
