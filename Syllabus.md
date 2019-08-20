@@ -38,64 +38,6 @@ Class participation is **required** in this course. You are expected to give **c
 
 We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-fs18.slack.com). We'll use Canvas for grading and for submitting assignments, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructors via email.
 
-### Course schedule
-
-|Week|Class Dates|Topic|Due|
-|---|---|---|---|
-|1|Aug. 21|Intro to course, review syllabus and go over course expectations and design examples.||
-|1|Aug. 23|Introduce semester projects, introduce HTML.|[Join Slack and Github](https://github.com/j4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
-|2|Aug. 28|Continue HTML||
-|2|Aug. 30|Github and Atom; build your first website|[First site](https://github.com/J4502-FS18/class/wiki/Assignment-%233:-Build-Your-First-Website) and [Meet with group](https://github.com/J4502-fs18/class/wiki/Assignment-%232:-Meet-with-group,-create-channel)|
-|3|Sept. 4|CSS||
-|3|Sept. 6|CSS||
-|4|Sept. 11|Color and Contrast|[HTML and CSS Quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|
-|4|Sept. 13|Typography|[Type and color assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%235:-Type-and-color)|
-|5|Sept. 18|Creative Brief, Guest speakers in class (see Slack channel)||
-|5|Sept. 20|Storyboarding and Planning|[Creative Brief](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
-|6|Sept. 25|Usability and Accessibility||
-|6|Sept. 27|Workday for storyboards and mockup|[Storyboards and mockups](https://github.com/J4502-fs18/class/wiki/Assignment-%237:-Storyboards-and-Mockups) Next week:[Usability Study](https://github.com/J4502-FS18/class/wiki/Assignment-%238:-Usability-Study)|
-|7|Oct. 2|Intro to Flexbox||
-|7|Oct. 4|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%239:-Flexbox)|
-|8|Oct. 9|Workday for first drafts||
-|8|Oct. 11|Present first drafts|[First drafts](https://github.com/j4502-fs18/class/wiki/Assignment-%2310:-First-Drafts)|
-|9|Oct. 16|Grid Layout||
-|9|Oct. 18|Introduction to Grid (CSS Specification)||
-|10|Oct. 23|Advanced CSS Grid||
-|10|Oct. 25|CSS Grid and CSS Media Queries|[Grid Assignment](https://github.com/J4502-FS18/class/wiki/Assignment-%2311:-Grid)|
-|11|Oct. 30|Javascript||
-|11|Nov. 1|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
-|12|Nov. 6|New tools from Google||
-|12|Nov. 8|No class||
-|13|Nov. 13|Work day for second drafts|
-|13|Nov. 15|Present second drafts|[Second drafts](https://github.com/j4502-fs18/class/wiki/Assignment-%2313:-Second-Drafts)|
-|XX|Week of Nov. 19|Thanksgiving break. No class|:poultry_leg:||
-|14|Nov. 27|It's About Ethics in Web Design|[Second draft critiques](https://github.com/j4502-fs18/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
-|14|Nov. 29|tba||
-|15|Dec. 4|Workday for final draft||
-|15|Dec. 6|Evaluations, wrapups||
-|Final|TBA|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs18/class/wiki/Final-Project)|
-
-### Milestones and due dates
-
-|--Date--|Assignment Name and Link|Points Possible|
-|--------|--------------------------------------|------|
-|Aug. 24|[A1: Slack and Github](https://github.com/J4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
-|Sept. 4|[A2: Meet with group, create group channel](https://github.com/J4502-fs18/class/wiki/Assignment-%232:-Meet-with-group,-create-channel)|10|
-|Sept. 1|[A3: Your first site](https://github.com/J4502-FS18/class/wiki/Assignment-%233:-Build-Your-First-Website)|25|
-|Sept. 11|[A4: HTML and CSS quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|25|
-|Sept. 17|[A5: Styles, type and color](https://github.com/J4502-fs18/class/wiki/Assignment-%235:-Type-and-color)|50|
-|Sept. 20|[A6: Creative brief and style guide](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|50|
-|Sept. 27|[A7: Storyboards and Mockups](https://github.com/J4502-fs18/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|75|
-|Oct. 1|[A8: Usability study](https://github.com/J4502-fs18/class/wiki/Assignment-%238:-Usability-Study)|100|
-|Oct. 8|[A9: Flexbox](https://github.com/J4502-fs18/class/wiki/Assignment-%239:-Flexbox) |50|
-|Oct. 11|[A10: First Drafts](https://github.com/J4502-fs18/class/wiki/Assignment-%2310:-First-Drafts)|75|
-|Oct. 29|[A11: Grid](https://github.com/J4502-fs18/class/wiki/Assignment-%2311:-Grid)|50|
-|Nov. 5|[A12: Javascript](https://github.com/J4502-fs18/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|20|
-|Nov. 8|[A13: Second Drafts](https://github.com/J4502-fs18/class/wiki/Assignment-%2313:-Second-Drafts)|75|
-|Nov. 16|[A14: Second Draft Critiques](https://github.com/j4502-fs18/class/wiki/Assignment-%2314:-Second-Draft-Critique)|35|
-|TBA|[Final Project Presentation](https://github.com/J4502-fs18/class/wiki/Final-Project)|250|
-|Dec. 14|[Participation](https://github.com/J4502-fs18/class/wiki/Assignment-%230:-Participation)|100|
-
 ### Grade breakdown
 
 |Task|Points|% of Grade|
