@@ -29,3 +29,9 @@ https://www.columbiamissourian.com/news/state_news/milked-dry-missouri-s-diminis
 https://www.komu.com/news/evaporating-lower-milk-prices-threaten-a-missouri-family-s-legacy
 
 Contact: morimurar@missouri.edu
+
+## Filling the gaps
+
+This is a project from Missourian photo editors and photographers. They identified areas of Columbia where they didn’t regularly have photo assignments. Photographers were assigned to come up with a photo story from one of these “coverage gaps.” This project would create a site to display this work.
+
+Contact: TBA 
