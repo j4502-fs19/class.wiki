@@ -1,5 +1,5 @@
 ## Ranking the projects
-By 5 p.m. TBA, send your top three preferences ranked to Rob via Slack direct message. If you have a particular reason for interest in the projects you ranked, please share with me.
+By 5 p.m. Friday, Aug. 23, send your top three preferences ranked to your class instructor via Slack direct message. If you have a particular reason for interest in the projects you ranked, please share with us.
 
 **Example:**
 
