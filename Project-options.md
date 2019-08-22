@@ -9,6 +9,12 @@ By 5 p.m. TBA, send your top three preferences ranked to Rob via Slack direct me
 
 3. Bur Oak Brewing — I'm a strat-comm student looking for experience in designing sites for a wide range of audiences.
 
+## Future of Agriculture
+
+The Columbia Missourian and the University of Missouri Office of Extension are partnering to produce a special section on the Future of Agriculture and are in need of a website to complement the print tabloid.  We would like the site to reflect the design of the print section but also afford readers greater access to graphics, photos and videos that cannot fit or function in a print medium.  Additionally, story pages should include interactive links to related resources as well as multiple IAB standard advertising placements. The site would live permanently www.columbiamissourian.com and needs to be mobile friendly.  The print section and website will publish/launch in January, 2020.
+
+Contacts: abbottjm@missouri.edu and chesterb@missouri.edu
+
 ## SABEW redesign  
 
 The 55-year-old Society for Advancing Business Editing and Writing would like assistance with a website redesign. We want a student team to walk us through a discovery process about our strategy, content and site architecture. A related element we need help thinking through is a new database our members will log into.
