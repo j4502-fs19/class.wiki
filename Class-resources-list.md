@@ -278,7 +278,7 @@ Other:
 - [UI Goodies](http://uigoodies.com/index.html)
 
 ## Storyboard Resources
-- [Prototyping: Fake It Till You Make It (Apple)](https://developer.apple.com/videos/play/design/12/)
+- [Prototyping: 60 Second Prototyping (Apple)](https://developer.apple.com/videos/play/wwdc2017/818/)
 - [Interface Sketch Templates](http://www.interfacesketch.com)
 - [Draw.io sketching website](https://www.draw.io)
 - [Sneakpeekit (printable grids for drawing)](http://sneakpeekit.com)
