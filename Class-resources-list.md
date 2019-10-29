@@ -235,6 +235,7 @@ Other:
 - [The Future Mundane](https://vimeo.com/139358108)
 - [Webstock ‘13: Mike Monteiro - How Designers Destroyed the World](https://vimeo.com/68470326)
 - [Resilience by Jeremy Keith](https://vimeo.com/254115159)
+- [A List Apart Video Resources](https://aneventapart.com/news/videos)
 
 ## Google Maps API and tutorial information
 
