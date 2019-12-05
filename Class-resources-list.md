@@ -66,6 +66,7 @@ Here you'll find a list of class resources that will help you through various as
 - [HTML tag definitions](http://www.w3schools.com/tags/default.asp)
 - [HTML Validator](https://validator.w3.org)
 - [Marksheet, an HTML reference](http://marksheet.io)
+- [A guide to HTML head elements](https://htmlhead.dev)
 - [Don't Fear the Internet](http://www.dontfeartheinternet.com)
 - [Web Platform Docs](http://docs.webplatform.org/wiki/Main_Page)
 - [Elements of HTML (from the W3C)](http://w3c.github.io/elements-of-html/)
