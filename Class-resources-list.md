@@ -111,6 +111,7 @@ Here you'll find a list of class resources that will help you through various as
 - [A Visual Guide to CSS3 Flexbox Properties](https://scotch.io/tutorials/a-visual-guide-to-css3-flexbox-properties)
 - [Dive Into Flexbox](https://bocoup.com/weblog/dive-into-flexbox)
 - [CSS Writing Mode (Vertical type) explainer](https://ishadeed.com/article/css-writing-mode/)
+- [The thought process behind a Flexbox layout](https://css-tricks.com/the-thought-process-behind-a-flexbox-layout/)
 
 ## Grid (CSS Specification) 
 - [Labs by Jen Simmons](http://labs.jensimmons.com/)
