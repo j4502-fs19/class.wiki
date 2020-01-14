@@ -2,7 +2,6 @@ Here you'll find a list of class resources that will help you through various as
 
 ## Books 
 - [Resilient Web Design](https://resilientwebdesign.com)
-- [How to Code in HTML5 and CSS3](http://howtocodeinhtml.com)
 
 ## Web Philosophy and History
 
